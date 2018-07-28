@@ -2,13 +2,14 @@
 ```sql
 CREATE TABLE `TB_USERS` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
-  `access_token` varchar(255) NOT NULL UNIQUE
+  `access_token` varchar(255) NOT NULL
   `email` varchar(50) NOT NULL,
   `nickname` varchar(50) NOT NULL,
   `create_at` varchar(45) NOT NULL,
   `profile_image_url` varchar(128) DEFAULT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE KEY `email_UNIQUE` (`email`)
+  UNIQUE KEY `email_UNIQUE` (`email`),
+  UNIQUE KEY `access_token_UNIQUE` (`access_token`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 ```
 
