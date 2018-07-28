@@ -6,7 +6,7 @@ CREATE TABLE `TB_USERS` (
   `email` varchar(50) NOT NULL,
   `nickname` varchar(50) NOT NULL,
   `create_at` varchar(45) NOT NULL,
-  `profile_url` varchar(128) DEFAULT NULL,
+  `profile_image_url` varchar(128) DEFAULT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `email_UNIQUE` (`email`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
