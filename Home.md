@@ -50,19 +50,6 @@ CREATE TABLE `TB_FAVORITES` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 ```
 
-### TB_MISSIONS
-```sql
-CREATE TABLE `TB_MISSIONS` (
-  `id` int(11) NOT NULL AUTO_INCREMENT,
-  `user_id` int(11) NOT NULL,
-  `mission_name` varchar(45) NOT NULL,
-  `clear_count` int(11) NOT NULL,
-  `step_one` tinyint(4) NOT NULL,
-  `step_two` tinyint(4) NOT NULL,
-  PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8
-```
-
 ### TB_REGIONS
 ```sql
 CREATE TABLE `TB_REGIONS` (
