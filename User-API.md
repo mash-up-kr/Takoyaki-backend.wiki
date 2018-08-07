@@ -20,7 +20,7 @@
 {
   "result": {
     "token": "9172ahsfag3718dhfua38",
-    "created_at": "2018-08-07 21:13:00"
+    "created_at": "2018-08-07T21:13:00"
   }
 }
 ```
