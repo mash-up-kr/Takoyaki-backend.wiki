@@ -8,8 +8,9 @@
 
 | key | value | type | info | 
 |:-------:|:-------:|:-------:|:-------:|
-|   id    |   2    |   int   |  해당 핀의 트럭의 id |
-
+|   longitude    |   38.62808560066454    |   double   |  위도 |
+| latitude | 126.21003491241743 | double | 경도 |
+ 
 Response
 ---
 #### success
@@ -25,12 +26,28 @@ Response
 ## result
 ```json
 {
-  "result": {
+  "result": [ 
+    {
     "truckName": "도농",
     "region": "서울",
     "description": "언제 오시는지는 모르겠지만 트럭이 두대 정도 번갈아가며 오는 것 같습니다",
     "type": "takoyaki"
- }
+    },
+
+    {
+    "truckName": "원주 CGV앞 빨간트럭 아저씨",
+    "region": "서울",
+    "description": "버스타고 가다가도 내려서 사먹습니다.",
+    "type": "takoyaki"
+    },
+    
+    {
+    "truckName": "성신여대 타코야키",
+    "region": "서울",
+    "description": "암마 거의 매일 있는듯!",
+    "type": "takoyaki"
+    }
+]
 }
 ```
 
