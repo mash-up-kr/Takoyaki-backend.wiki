@@ -3,7 +3,7 @@
 CREATE TABLE `TB_USERS` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `access_token` varchar(255) NOT NULL
-  `email` varchar(50) NOT NULL,
+  `email` varchar(50) NULL,
   `nickname` varchar(50) NOT NULL,
   `create_at` datetime NOT NULL,
   `updated_at` datetime NOT NULL,
