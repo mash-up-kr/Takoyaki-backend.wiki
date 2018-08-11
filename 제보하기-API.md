@@ -80,20 +80,7 @@ status code : 201
 ```json
 {
   "code":"201",
-  "msg":"ok",
-  "result: {
-     "truck" : {
-        "truck_id" : 33,
-        "truckName" : "타코칸타빌레", 
-        "menu" : "스탠다드 6알, 치즈 7알",
-    	"price" : "3000원, 3500원",
-        "expiration_date" : 2018-08-09T16:34:24.757,
-        "region" : SEOUL,
-        "latitude" : 37.498095,
-        "longitude" : 127.07610,
-        "reported_at": 2018-08-09T16:34:24.757
-    }
-  }
+  "msg":"ok"
 }
 ```
 
