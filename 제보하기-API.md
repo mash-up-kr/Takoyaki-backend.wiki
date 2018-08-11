@@ -98,7 +98,6 @@ status code : 201
 {
   "code":"401"
   "msg":"Authentication failed (인증에 실패하였습니다.)"
-  "result: {}
 }
 ```
 
