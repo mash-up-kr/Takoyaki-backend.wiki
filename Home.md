@@ -5,7 +5,8 @@ CREATE TABLE `TB_USERS` (
   `access_token` varchar(255) NOT NULL
   `email` varchar(50) NOT NULL,
   `nickname` varchar(50) NOT NULL,
-  `create_at` varchar(45) NOT NULL,
+  `create_at` datetime NOT NULL,
+  `updated_at` datetime NOT NULL,
   `profile_image_url` varchar(128) DEFAULT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `email_UNIQUE` (`email`),
