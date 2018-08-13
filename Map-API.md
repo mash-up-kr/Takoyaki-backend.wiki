@@ -5,13 +5,20 @@
 
 - endpoint: GET /v1/map/truck
 
+- Headers 
+
+| Key          | Value                  |
+| ------------ | ---------------------- |
+| access_token | "dfasf23zcasdfwfeasdf" |
+
+- Body
 
 | key | value | type | info | 
 |:-------:|:-------:|:-------:|:-------:|
 |   longitude    |   38.62808560066454    |   double   |  위도 |
 | latitude | 126.21003491241743 | double | 경도 |
  
-Response
+### Response
 ---
 #### success
 - Http status code: 200
@@ -26,7 +33,9 @@ Response
 ## result
 ```json
 {
-  "result": [ 
+  "code":"200",
+  "msg":"ok",
+  "result": { 
     {
     "truck_name": "도농",
     "region": "서울",
@@ -47,7 +56,7 @@ Response
     "description": "암마 거의 매일 있는듯!",
     "type": "takoyaki"
     }
-]
+}
 }
 ```
 
