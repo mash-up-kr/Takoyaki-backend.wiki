@@ -44,13 +44,7 @@
 
 ### Response
 #### success
-- Http status code : 200
-- body
-
-| key | value | type | info |
-|-----|-------|------|------|
-| code | 204 | Integer | 응답코드 |
-| msg | OK | String | 응답메시지 |
+- Http status code : 204
 
 #### fail
 - Http status code : 500
