@@ -2,7 +2,7 @@
 
 ## 토큰 발급 api
 ### Request
-- end point : GET /v1/issue/token
+- end point : GET /v1/issue-token
 
 ### Response
 #### success
@@ -35,7 +35,7 @@
 
 ## 유저정보 업데이트 api
 ### Request
-- end point : PUT /v1/user/update
+- end point : PUT /v1/user-information
 - Header
 
 | key | value | type | info | essential |
