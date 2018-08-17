@@ -11,7 +11,7 @@
 
 | key | value | type | info |
 |-----|-------|------|------|
-| code | 200 | int | 응답코드 |
+| code | 200 | Integer | 응답코드 |
 | msg | OK | String | 응답메시지 |
 | result | result 값 참조 | json object | 결과 값 |
 
@@ -19,7 +19,7 @@
 ```json
 {
   "result": {
-    "token": "9172ahsfag3718dhfua38",
+    "token": "9172ahsfag3718dhfua38dajfalsf93",
     "created_at": "2018-08-07T21:13:00"
   }
 }
@@ -30,7 +30,7 @@
 
 | key | value | type | info |
 |-----|-------|------|------|
-| code | 500 | int | 응답코드 |
+| code | 500 | Integer | 응답코드 |
 | msg | Internal Server Error | String | 응답메시지 |
 
 ## 유저정보 업데이트 api
@@ -40,10 +40,8 @@
 
 | key | value | type | info | essential |
 |-----|-------|------|------|-----------|
-| Access-Token | 200 | int | 응답코드 |  |
-| msg | OK | String | 응답메시지 |  |
+| Access-Token | 9172ahsfag3718dhfua38dajfalsf93 | String | 유저 식별 토큰 | true |
 
-| result | result 값 참조 | json object | 결과 값 |
 ### Response
 #### success
 - Http status code : 200
@@ -51,25 +49,29 @@
 
 | key | value | type | info |
 |-----|-------|------|------|
-| code | 200 | int | 응답코드 |
+| code | 204 | Integer | 응답코드 |
 | msg | OK | String | 응답메시지 |
-| result | result 값 참조 | json object | 결과 값 |
 
-- result
-```json
-{
-  "result": {
-    "token": "9172ahsfag3718dhfua38",
-    "created_at": "2018-08-07T21:13:00"
-  }
-}
-```
 #### fail
 - Http status code : 500
 - body
 
 | key | value | type | info |
 |-----|-------|------|------|
-| code | 500 | int | 응답코드 |
+| code | 500 | Integer | 응답코드 |
 | msg | Internal Server Error | String | 응답메시지 |
+
+- Http status code : 401
+
+| key | value | type | info |
+|-----|-------|------|------|
+| code | 401 | Integer | 응답코드 |
+| msg | Unauthorized | String | 응답메시지 |
+
+- Http status code : 404
+
+| key | value | type | info |
+|-----|-------|------|------|
+| code | 404 | Integer | 응답코드 |
+| msg | Bad Request | String | 응답메시지 |
 
