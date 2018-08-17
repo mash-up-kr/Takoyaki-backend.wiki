@@ -56,6 +56,7 @@
 | msg | Internal Server Error | String | 응답메시지 |
 
 - Http status code : 401
+- body
 
 | key | value | type | info |
 |-----|-------|------|------|
@@ -63,6 +64,7 @@
 | msg | Unauthorized | String | 응답메시지 |
 
 - Http status code : 404
+- body
 
 | key | value | type | info |
 |-----|-------|------|------|
