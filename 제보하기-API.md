@@ -14,7 +14,7 @@
 
 | Key          | Value                  |
 | ------------ | ---------------------- |
-| access_token | "dfasf23zcasdfwfeasdf" |
+| Access-Token | "dfasf23zcasdfwfeasdf" |
 | Content-Type | multipart/form-data    |
 
  
