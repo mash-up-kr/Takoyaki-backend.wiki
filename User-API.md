@@ -2,7 +2,7 @@
 
 ## 토큰 발급 api
 ### Request
-- end point : GET /v1/issue-token
+- end point : GET /v1/issue/token
 
 ### Response
 #### success
