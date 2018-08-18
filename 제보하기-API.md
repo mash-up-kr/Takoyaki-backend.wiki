@@ -32,7 +32,7 @@ Content-Type : application/json
 | Key             | Value                  | Type   | Essential | Info          |
 | --------------- | ---------------------- | ------ | --------- | ------------- |
 | truck_name      | 타코칸타빌레           | string | true      | 상호명        |
-| discription           | 맛있어요        | string | false     | 상세설명          |
+| description           | 맛있어요        | string | false     | 상세설명          |
 | expiration_date | 2018-08-09             | Date   | true      | 제보 유효기간 |
 | region          | SEOUL                  | enum   | true      | 지역          |
 | latitude        | 37.498095              | double | true      | 위도          |
@@ -45,7 +45,7 @@ Content-Type : application/json
 ```json
 {	
     "truck_name":"타코칸타빌레",
-    "discription":"맛있어요",
+    "description":"맛있어요",
     "expiration_date": 2018-08-09,
     "region":SEOUL,
     "latitude":37.498095,
