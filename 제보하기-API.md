@@ -32,7 +32,6 @@ Content-Type : application/json
 | Key             | Value                  | Type   | Essential | Info          |
 | --------------- | ---------------------- | ------ | --------- | ------------- |
 | truck_name      | 타코칸타빌레           | string | true      | 상호명        |
-| menu            | 스탠다드 6알, 치즈 7알 | string | false     | 메뉴명        |
 | discription           | 맛있어요        | string | false     | 상세설명          |
 | expiration_date | 2018-08-09             | Date   | true      | 제보 유효기간 |
 | region          | SEOUL                  | enum   | true      | 지역          |
@@ -46,7 +45,6 @@ Content-Type : application/json
 ```json
 {	
     "truck_name":"타코칸타빌레",
-    "menu":"스탠다드 6알, 치즈 7알",
     "discription":"맛있어요",
     "expiration_date": 2018-08-09,
     "region":SEOUL,
