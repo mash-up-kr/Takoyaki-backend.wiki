@@ -33,7 +33,7 @@ Content-Type : application/json
 | --------------- | ---------------------- | ------ | --------- | ------------- |
 | truck_name      | 타코칸타빌레           | string | true      | 상호명        |
 | menu            | 스탠다드 6알, 치즈 7알 | string | false     | 메뉴명        |
-| price           | 3000원, 3500원         | string | false     | 가격          |
+| discription           | 맛있어요        | string | false     | 상세설명          |
 | expiration_date | 2018-08-09             | Date   | true      | 제보 유효기간 |
 | region          | SEOUL                  | enum   | true      | 지역          |
 | latitude        | 37.498095              | double | true      | 위도          |
@@ -47,7 +47,7 @@ Content-Type : application/json
 {	
     "truck_name":"타코칸타빌레",
     "menu":"스탠다드 6알, 치즈 7알",
-    "price":"3000원, 3500원",
+    "discription":"맛있어요",
     "expiration_date": 2018-08-09,
     "region":SEOUL,
     "latitude":37.498095,
@@ -64,18 +64,6 @@ Content-Type : application/json
 ### 성공
 
 status code : 201
-
-| Key             | Value                  | Type   | Essential | Info          |
-| --------------- | ---------------------- | ------ | --------- | ------------- |
-| truck_name      | 타코칸타빌레           | string | true      | 상호명        |
-| menu            | 스탠다드 6알, 치즈 7알 | string | false     | 메뉴명        |
-| price           | 3000원, 3500원         | string | false     | 가격          |
-| expiration_date | 2019-08-09             | date   | true      | 제보 유효기간 |
-| region          | SEOUL                  | enum   | true      | 지역          |
-| latitude        | 37.498095              | double | true      | 위도          |
-| longitude       | 127.07610              | double | true      | 경도          |
-| reported_at     | 2018-08-09             | date   | true      | 제보일        |
-| truck_id        | 33                     | long   | true      | 트럭Id        |
 
 ```json
 {
