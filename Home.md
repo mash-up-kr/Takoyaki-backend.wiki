@@ -2,6 +2,7 @@
 ```sql
 CREATE TABLE `TB_USERS` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
+  `token_created_at` datetime NOT NULL,
   `access_token` varchar(255) NOT NULL
   `email` varchar(50) NULL,
   `nickname` varchar(50) NOT NULL,
